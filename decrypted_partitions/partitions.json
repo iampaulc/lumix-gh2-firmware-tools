@@ -1,0 +1,18 @@
+[
+  {
+    "index": 0,
+    "name": "program",
+    "fileOffsetHex": "0x600",
+    "size": 15204352,
+    "flashAddrHex": "0x00000000",
+    "file": "00_program.bin"
+  },
+  {
+    "index": 1,
+    "name": "eep",
+    "fileOffsetHex": "0xe80600",
+    "size": 393216,
+    "flashAddrHex": "0x00fa0000",
+    "file": "01_eep.bin"
+  }
+]
